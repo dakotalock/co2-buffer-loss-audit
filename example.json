@@ -1,0 +1,5 @@
+[
+  {"arrival":10,"sink":0,"capacity":8,"loss_cap":3},
+  {"arrival":5,"sink":0,"capacity":4,"loss_cap":1},
+  {"arrival":0,"sink":10,"capacity":4,"loss_cap":0}
+]
